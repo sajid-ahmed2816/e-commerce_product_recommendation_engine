@@ -4,7 +4,6 @@ import streamlit as st
 from src.recommendation import search_products, get_recommendations
 
 products = joblib.load("models/products.pkl")
-tfidf = joblib.load("models/tfidf_vectorizer.pkl")
 similarity_matrix = joblib.load("models/similarity_matrix.pkl")
 
 # Page configuration
