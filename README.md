@@ -257,19 +257,17 @@ The Streamlit interface currently loads its saved product data and similarity ma
 
 ## Screenshots
 
-Add screenshots of the working application below:
-
 ### 1. Product Search
 
-`![Product Search](screenshots/product-search.png)`
+![Product Search](screenshots/product-search.png)
 
 ### 2. Product Details and Recommendations
 
-`![Recommendations](screenshots/product-recommendations.png)`
+![Recommendations](screenshots/product-recommendations.png)
 
 ### 3. FastAPI Swagger Documentation
 
-`![Swagger Documentation](screenshots/swagger-docs.png)`
+![Swagger Documentation](screenshots/swagger-docs.png)
 
 ## Key Learning Outcomes
 
