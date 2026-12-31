@@ -9,9 +9,9 @@ similarity_matrix = joblib.load("models/similarity_matrix.pkl")
 
 # Page configuration
 st.set_page_config(
-    page_title="E-commerce Product Recommendation Engine",
-    page_icon="🛍️",
-    layout="wide"
+  page_title="E-commerce Product Recommendation Engine",
+  page_icon="🛍️",
+  layout="wide"
 )
 
 # Application title
